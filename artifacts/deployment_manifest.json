@@ -1,0 +1,39 @@
+{
+  "python_minor": "3.13",
+  "dataset_rows": 85083,
+  "eligible_by_month": {
+    "7": 29073,
+    "8": 28076,
+    "9": 26878
+  },
+  "files": {
+    "artifacts/phase5/den_departures.parquet": {
+      "bytes": 1026585,
+      "sha256": "54f5093babf6d8b30919ea92e2ef4a30c066673c47eb5f87a90b511c28d1388b"
+    },
+    "artifacts/phase5/september_baselines.json": {
+      "bytes": 205,
+      "sha256": "88bfd7aa0525e676c463f333cfa8c4d895096065f2105b7b3d370ceeab541899"
+    },
+    "artifacts/phase3/model.pkl": {
+      "bytes": 242511,
+      "sha256": "e9c51df091f6d6e2c35734c590f8d9389e5a096e3272c9878c9aeb5f585f0e66"
+    },
+    "artifacts/phase3/metrics.json": {
+      "bytes": 1743,
+      "sha256": "f634929fe1d4f1fa979333321a50ae32bb304a248572237eb88df5ca81f34159"
+    },
+    "artifacts/phase3/feature_schema.json": {
+      "bytes": 742,
+      "sha256": "f1649f3875b6b50a277d9943dce53ff057e5bb84c48f6f88d6ce3775dabe70d4"
+    },
+    "artifacts/phase3/selection.json": {
+      "bytes": 877,
+      "sha256": "469bcd1dca44916a1548f7c57d966699999efd227511d822b987b480a6b73d9e"
+    },
+    "artifacts/phase4/2026-08-05/comparison.csv": {
+      "bytes": 1556,
+      "sha256": "7d2e2b8ff3490d30ac44fca3cd951c68edf968108e578a4e6aca51e1fb3391d7"
+    }
+  }
+}

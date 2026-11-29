@@ -1,0 +1,34 @@
+{
+  "source_fields": [
+    "airline",
+    "destination",
+    "distance_miles",
+    "flight_date",
+    "scheduled_departure_hhmm"
+  ],
+  "features_in_order": [
+    "airline",
+    "destination",
+    "distance_miles",
+    "scheduled_hour",
+    "scheduled_minute",
+    "day_of_week",
+    "month"
+  ],
+  "categorical": [
+    "airline",
+    "destination"
+  ],
+  "numeric": [
+    "distance_miles",
+    "scheduled_hour",
+    "scheduled_minute",
+    "day_of_week",
+    "month"
+  ],
+  "target": "departure_delay_minutes",
+  "calendar": "BTS service date, Monday=0, month=1..12",
+  "clock": "Scheduled local HHMM, 2400 becomes hour 0 and minute 0",
+  "unseen_category": "Encoded as -1 and handled as missing by the tree",
+  "sklearn_version": "1.7.2"
+}

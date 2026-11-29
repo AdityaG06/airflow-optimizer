@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#8298AA"
+backgroundColor = "#111820"
+secondaryBackgroundColor = "#1E2933"
+textColor = "#E3E5E3"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Keep the optional agent endpoint disabled.
+enableAgentApi = false

@@ -1,0 +1,11 @@
+scenario,schedule,mode,capacity,shift,penalty,status,seconds,flights,peak,mean_load,moved,moved_pct,mean_shift,total_shift,max_shift,overloaded_slots,overload_flights,congestion,objective,feasible
+loose,baseline,soft,80,30,1,OPTIMAL,0.028517,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+loose,optimized,soft,80,30,1,OPTIMAL,0.028517,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+congested,baseline,soft,40,30,1,OPTIMAL,0.18923800000000002,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,7.0,102.0,2260.0,2260.0,True
+congested,optimized,soft,40,30,1,OPTIMAL,0.18923800000000002,902.0,51.0,18.791666666666668,46.0,5.099778270509978,0.8791574279379157,793.0,20.0,8.0,57.0,481.0,1274.0,True
+higher_penalty,baseline,soft,40,30,3,OPTIMAL,0.180099,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,7.0,102.0,2260.0,2260.0,True
+higher_penalty,optimized,soft,40,30,3,OPTIMAL,0.180099,902.0,64.0,18.791666666666668,12.0,1.3303769401330376,0.2006651884700665,181.0,16.0,7.0,90.0,1540.0,2083.0,True
+hard_feasible,baseline,hard,55,30,1,OPTIMAL,0.006286000000000001,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,2.0,29.0,505.0,,False
+hard_feasible,optimized,hard,55,30,1,OPTIMAL,0.006286000000000001,902.0,55.0,18.791666666666668,29.0,3.2150776053215075,0.5332594235033259,481.0,20.0,0.0,0.0,0.0,481.0,True
+hard_infeasible,baseline,hard,15,30,1,INFEASIBLE,0.001422,902.0,76.0,18.791666666666668,0.0,0.0,0.0,0.0,0.0,22.0,454.0,14532.0,,False
+hard_infeasible,optimized,hard,15,30,1,INFEASIBLE,0.001422,,,,,,,,,,,,,
