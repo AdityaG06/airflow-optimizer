@@ -94,3 +94,20 @@ def test_model_checksum_rejected_before_deserialization(tmp_path, monkeypatch):
     monkeypatch.setattr(data.pickle, "loads", forbidden)
     with pytest.raises(ValueError, match="checksum mismatch"):
         data._load_frozen_model()
+
+
+def test_impact_panels_align_scenarios_without_dropping_values():
+    import json
+
+    at = app()
+    page(at, "Business Impact")
+    figure = json.loads(at.get("plotly_chart")[0].proto.spec)
+    saved = data.scenarios().query("schedule == 'optimized'").set_index("scenario")
+    names = ["congested", "higher_penalty", "hard_feasible"]
+    for trace, field in zip(figure["data"], ["congestion", "total_shift"], strict=True):
+        assert trace["x"] == saved.loc[names, field].tolist()
+        assert len(trace["y"]) == len(names)
+        assert "%{y}" in trace["hovertemplate"]
+    assert figure["data"][0]["y"] == figure["data"][1]["y"]
+    assert figure["layout"]["yaxis2"]["matches"] == "y"
+    assert figure["layout"]["yaxis2"]["showticklabels"] is False

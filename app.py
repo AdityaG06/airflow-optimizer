@@ -219,12 +219,12 @@ def impact():
                 f'Increasing λ to 3 limits adjustment to {high.total_shift:,.0f} minutes, '
                 f'while squared overload rises from {low.congestion:,.0f} to {high.congestion:,.0f}.</div>', unsafe_allow_html=True)
     section("Congestion versus displacement")
-    st.caption("Squared overload (Q) adds the square of flights above capacity per slot. Total adjustment (D) adds all minutes moved. The top two rows compare disruption weights at capacity 40. The separated gray row tests a hard limit of 55.")
+    st.caption("Squared overload (Q) adds the square of flights above capacity per slot. Total adjustment (D) adds all minutes moved. Scenario rows align across both panels. The top two rows compare disruption weights at capacity 40. The separated gray row tests a hard limit of 55.")
     scenarios = [("congested", "Soft · λ=1 · cap 40", TEAL), ("higher_penalty", "Soft · λ=3 · cap 40", BLUE),
                  ("hard_feasible", "Hard · cap 55", "#687780")]
     labels = [label for _, label, _ in scenarios]
     colors = [color for _, _, color in scenarios]
-    chart = make_subplots(rows=1, cols=2, subplot_titles=("Squared overload (Q)", "Total adjustment (min)"),
+    chart = make_subplots(rows=1, cols=2, shared_yaxes=True, subplot_titles=("Squared overload (Q)", "Total adjustment (min)"),
                           horizontal_spacing=.16)
     for col, field, suffix in [(1, "congestion", ""), (2, "total_shift", " min")]:
         values = [optimized.loc[name, field] for name, _, _ in scenarios]

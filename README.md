@@ -2,6 +2,8 @@
 
 **Flight delay analytics and constrained departure scheduling for Denver International Airport (DEN).**
 
+**[Open the live dashboard](https://airflow-optimizer-den.streamlit.app/)**
+
 An end-to-end Python project that turns Bureau of Transportation Statistics (BTS) flight records into validated data, Structured Query Language (SQL) analysis, a chronological prediction experiment, and an interactive scheduling simulator. The four-page Streamlit dashboard connects these methods in one application.
 
 **Python · DuckDB SQL · Parquet · scikit-learn · OR-Tools · Plotly · Streamlit**
@@ -141,4 +143,4 @@ Streamlit Community Cloud entrypoint: **`app.py`**, repository root, **Python 3.
 
 [Deployment runbook](docs/deployment.md) · [Security and artifact trust](SECURITY.md) · [Detailed methods and offline commands](docs/methods.md)
 
-This repository is prepared for publication. A live application link will be added only after deployment has been observed and tested.
+The public dashboard runs on Streamlit Community Cloud and was verified on November 30, 2026. No sign-in is required to explore the application.
